@@ -1,0 +1,17 @@
+# data and large artefacts are never committed
+*.bin
+*.pt
+*.pyc
+*.safetensors
+.env
+.ipynb_checkpoints/
+.pytest_cache/
+__pycache__/
+checkpoints/
+external/
+report/*.aux
+report/*.fdb_latexmk
+report/*.fls
+report/*.log
+report/*.out
+report/*.synctex.gz

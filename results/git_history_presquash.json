@@ -1,0 +1,135 @@
+{
+ "note": "Record of the git history before it was squashed into a single commit on 2026-11-30. The full original history is preserved in a git bundle (ATML-PA4-full-history.bundle) kept by the author. 'commits' lists every commit before the one that added this file.",
+ "b3_prediction": {
+  "file": "configs/task2.yaml",
+  "key": "prediction_before_evaluation",
+  "first_commit_with_prediction": {
+   "commit": "a8537b920ea043601361acd2ccf6752a5c18c8a5",
+   "author_date": "2026-11-22T11:41:09+05:00"
+  },
+  "commits_touching_file": [
+   "a8537b920ea043601361acd2ccf6752a5c18c8a5"
+  ]
+ },
+ "first_b3_result": {
+  "file": "results/task2/mqar/runs/hybrid_K16_mixed_s6304.json",
+  "commit": "0ed460f8830310053c0526014ea85817a7ee67d7",
+  "author_date": "2026-11-23T16:53:25+00:00"
+ },
+ "commits": [
+  {
+   "commit": "a8537b920ea043601361acd2ccf6752a5c18c8a5",
+   "author_date": "2026-11-22T11:41:09+05:00",
+   "committer_date": "2026-11-22T11:41:09+05:00",
+   "subject": "ATML PA4: compression, efficient attention/KV memory, speculative decoding"
+  },
+  {
+   "commit": "93f636f258d2e1d135347cfe2d242e2184d40b88",
+   "author_date": "2026-11-22T13:19:20+05:00",
+   "committer_date": "2026-11-22T13:19:20+05:00",
+   "subject": "Point notebooks and report at adilawan1/ATML-PA4"
+  },
+  {
+   "commit": "14dc20fd2e31e1be1c05d1226e5eac202263e796",
+   "author_date": "2026-11-22T22:40:44+05:00",
+   "committer_date": "2026-11-22T22:40:44+05:00",
+   "subject": "Audit fixes vs handout + disconnect-safe checkpointing"
+  },
+  {
+   "commit": "78dfe00053c400d095d9342ec57031d44d36886f",
+   "author_date": "2026-11-23T19:54:12+05:00",
+   "committer_date": "2026-11-23T19:54:12+05:00",
+   "subject": "T4 support notes; expandable CUDA segments in notebook setup"
+  },
+  {
+   "commit": "7a09f837088c15abd24f16d3283d59ee4d5f92d8",
+   "author_date": "2026-11-23T20:22:25+05:00",
+   "committer_date": "2026-11-23T20:22:25+05:00",
+   "subject": "Drop-in prefix-bank generator (course script fails on transformers 4.57.1)"
+  },
+  {
+   "commit": "81eefccac8209db2012056ec0912a506dfef55d5",
+   "author_date": "2026-11-23T21:50:47+05:00",
+   "committer_date": "2026-11-23T21:50:47+05:00",
+   "subject": "Per-seed MQAR table"
+  },
+  {
+   "commit": "0ed460f8830310053c0526014ea85817a7ee67d7",
+   "author_date": "2026-11-23T16:53:25+00:00",
+   "committer_date": "2026-11-23T16:53:26+00:00",
+   "subject": "Add Task 2 results"
+  },
+  {
+   "commit": "e85961c9679c22939d7b2f75454b65190f6ed1bf",
+   "author_date": "2026-11-23T21:55:10+05:00",
+   "committer_date": "2026-11-23T21:55:10+05:00",
+   "subject": "Task 2 figures: small-multiple learning curves, labelled heatmaps; regenerate tables"
+  },
+  {
+   "commit": "a18ca2d8269395308fa36dce780755805802d610",
+   "author_date": "2026-11-23T18:29:48+00:00",
+   "committer_date": "2026-11-23T18:29:48+00:00",
+   "subject": "Add Task 1 results"
+  },
+  {
+   "commit": "4a8ad90ada604f32c59c77947f386ea73cfe3deb",
+   "author_date": "2026-11-23T23:42:23+05:00",
+   "committer_date": "2026-11-23T23:42:23+05:00",
+   "subject": "Task 1 analysis: HellaSwag bootstraps over all shared IDs, separate quantization zeros from pruning sparsity; regenerate"
+  },
+  {
+   "commit": "c2da1c79807c5534e91ead1989722d66870bc40d",
+   "author_date": "2026-11-24T05:12:09+00:00",
+   "committer_date": "2026-11-24T05:12:09+00:00",
+   "subject": "Add Task 3 results"
+  },
+  {
+   "commit": "c12e7220a036990b91cc309bd0338eb3beef8b76",
+   "author_date": "2026-11-24T10:15:16+05:00",
+   "committer_date": "2026-11-24T10:15:16+05:00",
+   "subject": "Task 3 analysis: answer-present vs format compliance, zoomed acceptance plot, readable distillation curves; regenerate"
+  },
+  {
+   "commit": "d15a7605e3f398a8f6b27620d3515166b5a61db5",
+   "author_date": "2026-11-24T11:28:21+05:00",
+   "committer_date": "2026-11-24T11:28:21+05:00",
+   "subject": "Results validation against the handout (64 checks) -> results/validation.md"
+  },
+  {
+   "commit": "6839b2a650390b32a5a3b7b352ff884a926b739c",
+   "author_date": "2026-11-24T11:37:53+05:00",
+   "committer_date": "2026-11-24T11:37:53+05:00",
+   "subject": "Report figures/tables generators, decode-only speedup, regenerate stale analysis overwritten by Drive sync; NeurIPS 2025 style"
+  },
+  {
+   "commit": "13204e3757c2dc547ba22d462d2def93ade58e61",
+   "author_date": "2026-11-24T11:45:35+05:00",
+   "committer_date": "2026-11-24T11:45:35+05:00",
+   "subject": "Write NeurIPS-format report (8-page main text, tables/figures generated from results)"
+  },
+  {
+   "commit": "19ec530eaab34d6db0ede45d103ee4604b7354f0",
+   "author_date": "2026-11-24T14:30:40+05:00",
+   "committer_date": "2026-11-24T14:30:40+05:00",
+   "subject": "Report: plainer prose, same facts and numbers; title made descriptive"
+  },
+  {
+   "commit": "becb4a41163c337ebf0be807cfb3cda8f6cf9285",
+   "author_date": "2026-11-24T14:40:35+05:00",
+   "committer_date": "2026-11-24T14:40:35+05:00",
+   "subject": "Report: close handout gaps (per-task results/analysis subsections, mean NLL + raw HS acc, Q3 byte slack, 1/K baseline, state bytes, full C5 grid, spec peak memory/truncation, test coverage); fix continuation claim"
+  },
+  {
+   "commit": "a3d898a14bdc475314f9f49defc0f13a3b204036",
+   "author_date": "2026-11-24T14:54:59+05:00",
+   "committer_date": "2026-11-24T14:54:59+05:00",
+   "subject": "Audit every report claim against saved results; correct 17 unsupported/incorrect statements; restore qualitative.json overwritten by a data-less regeneration"
+  },
+  {
+   "commit": "678a0eb768e92e6d7a00141b89753b7a76b7eda3",
+   "author_date": "2026-11-30T01:14:52+05:00",
+   "committer_date": "2026-11-30T01:14:52+05:00",
+   "subject": "Report: final wording, 512-token prefill, reserved memory, speculative peak (mean/max), --prefix-banks fix"
+  }
+ ]
+}
